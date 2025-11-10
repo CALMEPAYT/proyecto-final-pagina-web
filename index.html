@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcoUAO</title>
+    <link rel="stylesheet" href="cc/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>EcoUAO</h1>
+
+        <nav>
+        
+    <button onclick="mostrarSeccion('inicio')">👆 Inicio</button>
+    <button onclick="mostrarSeccion('nosotros')">👥 Sobre Nosotros</button>
+    <button onclick="mostrarSeccion('mapa')">🗺️ Mapa UAO</button>
+    <button onclick="mostrarSeccion('ods')">🌍 ODS 12.5</button>
+    <button onclick="mostrarSeccion('recompensas')">🏅 Recompensas</button>
+</nav>
+
+        
+            
+            
+        </nav>
+    </header>
+
+    <!-- Secciones -->
+    <main>
+
+        <section id="inicio" class="seccion activa">
+            <h2>Bienvenido a EcoUAO</h2>
+            <p>Un programa que impulsa la sostenibilidad dentro de la Universidad Autónoma de Occidente.</p>
+            <div style="text-align:center;">
+  <h3>Escanea este QR para abrir EcoUAO</h3>
+  <div id="qrcode" style="width:200px; height:200px; margin:auto;"></div>
+</div>
+        </section>
+
+        <section id="nosotros" class="seccion">
+            <h2>Nosotros</h2>
+            <p> <p style="text-align:center; font-size:1.2rem;">
+        Somos un proyecto que está conformado por:
+        <br><br>
+        • Carlos Mena
+        <br>
+        • Juan Manuel Ospina
+        <br>
+        • Luz Adriana Torres
+        <br>
+        • Juan Felipe Echeverry
+        <br>
+         ESTAMOS EN LA CARRERA DE INGENERIA INFORMATICA EN EL PRIMER SEMESTRE
+        </section>
+        <section id="mapa" class="seccion">
+    <h2>🗺️ Mapa UAO</h2>
+    <p>Ubicación de los puntos ecológicos dentro del campus:</p>
+
+    <div class="mapa-container">
+        <img src="WhatsApp Image 2025-11-06 at 5.18.40 PM.jpeg"Mapa UAO" class="mapa-img">
+        
+        <!-- Puntos rojos -->
+        <div class="punto" style="top: 40%; left: 45%;"></div> <!-- Aulas 1 -->
+        <div class="punto" style="top: 48%; left: 52%;"></div> <!-- Aulas 2 -->
+        <div class="punto" style="top: 55%; left: 60%;"></div> <!-- Aulas 3 -->
+        <div class="punto" style="top: 60%; left: 70%;"></div> <!-- Aulas 4 -->
+        <div class="punto" style="top: 70%; left: 40%;"></div> <!-- Cafetería -->
+        <div class="punto" style="top: 30%; left: 50%;"></div> <!-- Arco -->
+    </div>
+</section>
+
+
+        <section id="ods" class="seccion">
+    <h2>🌍 ODS 12.5</h2>
+    <p><strong>"Reducir considerablemente la generación de desechos para 2030 mediante la prevención, reducción, reciclaje y reutilización."</strong></p>
+    <p>Esta meta busca promover la sostenibilidad mediante buenas prácticas de manejo de residuos dentro de la comunidad universitaria.</p>
+</section>
+
+
+        <section id="recompensas" class="seccion">
+            <h2>Recompensas EcoUAO</h2>
+
+            <div class="card">
+                <h3>🏆 Reconocimiento académico</h3>
+                <p><strong>20 puntos EcoUAO</strong></p>
+                <p>Mención como “Participante activo en sostenibilidad”.</p>
+            </div>
+
+            <div class="card">
+                <h3>📜 Certificado de compromiso ambiental</h3>
+                <p><strong>100 puntos EcoUAO</strong></p>
+                <p>Certificado oficial de la UAO.</p>
+            </div>
+
+            <div class="card">
+                <h3>🎓 Décimas en una nota</h3>
+                <p><strong>45 puntos EcoUAO</strong></p>
+                <p>Bonificación de hasta 0.5 décimas en una materia.</p>
+            </div>
+
+            <div class="card">
+                <h3>📚 Horas extra en biblioteca</h3>
+                <p><strong>20 puntos EcoUAO</strong></p>
+                <p>Extiende el préstamo de libros o iPad por 2 horas.</p>
+            </div>
+           <br><br>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+  // Genera el QR con la URL de la página actual automáticamente
+  new QRCode(document.getElementById("qrcode"), {
+    text: window.location.href,
+    width: 200,
+    height: 200,
+    correctLevel: QRCode.CorrectLevel.H
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #e8f5e9;
+    color: #1b4332;
+}
+
+/* HEADER */
+header {
+    background: #2d6a4f;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+}
+
+/* TITULO MÁS GRANDE */
+header h1 {
+    font-size: 3.2rem;
+    font-weight: 800;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+/* NAV BAR */
+nav {
+    margin-top: 25px;
+}
+
+nav button {
+    background: white;
+    color: #2d6a4f;
+    border: none;
+    padding: 12px 20px;
+    margin: 6px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+nav button:hover {
+    background: #95d5b2;
+}
+
+/* SECCIONES */
+main {
+    padding: 40px 20px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.seccion {
+    display: none;
+    margin-top: 40px; /* SEPARACIÓN BAJO EL TÍTULO */
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+.seccion.activa {
+    display: block;
+}
+
+.seccion h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #1b4332;
+}
+
+/* TARJETAS */
+.card {
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    border-left: 6px solid #2d6a4f;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+}
+
+/* ANIMACIÓN */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+.mapa-container {
+    position: relative;
+    max-width: 600px;
+    margin: auto;
+    margin-top: 20px;
+}
+
+.mapa-img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.2);
+}
+
+.punto {
+    width: 15px;
+    height: 15px;
+    background: red;
+    border-radius: 50%;
+    position: absolute;
+}
